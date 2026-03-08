@@ -16,7 +16,7 @@ const transacoesUl = document.querySelector('#transacoes');
 // Vamos usar o WebStorage para persistir as transações
 const chave_transacoes_ls = 'transacoes';
 let transacoesSalvas;
-let proximoId = 0; // NOVO: Controla o próximo ID incremental
+let proximoId = 0; 
 
 // Inicializa transacoes salvas
 try{
